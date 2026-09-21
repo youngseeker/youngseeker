@@ -150,10 +150,10 @@ https://adeyemiadeniji.substack.com/
 <!-- LATEST_SUBSTACK:START -->
 | Latest writing | Date |
 |---|---:|
+| [The Discipline of Knowing What You Know](https://adeyemiadeniji.substack.com/p/the-discipline-of-knowing-what-you-know) | 2026-09-20 |
 | [When Excitement Speaks Louder Than Evidence](https://adeyemiadeniji.substack.com/p/when-excitement-speaks-louder-than) | 2026-09-14 |
 | [Confidence Is Not the Absence of Doubt](https://adeyemiadeniji.substack.com/p/confidence-is-not-the-absence-of) | 2026-09-06 |
 | [Are You Confident, or Are You Just Good at Proving Yourself?](https://adeyemiadeniji.substack.com/p/are-you-confident) | 2026-08-30 |
-| [Integrity Is What Happens When Your Values Become Inconvenient](https://adeyemiadeniji.substack.com/p/architecture-of-integrity) | 2026-08-23 |
 <!-- LATEST_SUBSTACK:END -->
 
 ---

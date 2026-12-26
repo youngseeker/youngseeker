@@ -168,10 +168,10 @@ https://adeyemiadeniji.substack.com/
 <!-- LATEST_SUBSTACK:START -->
 | Latest writing | Date |
 |---|---:|
+| [What Focus Gave Me, and What It Cost](https://adeyemiadeniji.substack.com/p/what-focus-gave-me-and-what-it-cost) | 2026-12-26 |
 | [Adaptivity: Learning to Change When Your Old Ways Stop Working](https://adeyemiadeniji.substack.com/p/adaptivity-learning-to-change-when-your-old-ways-stop-working) | 2026-11-14 |
 | [Maybe Working Harder Isn't Always the Answer](https://adeyemiadeniji.substack.com/p/maybe-working-harder-isnt-always) | 2026-10-11 |
 | [The Discipline of Knowing What You Know](https://adeyemiadeniji.substack.com/p/the-discipline-of-knowing-what-you-know) | 2026-09-20 |
-| [When Excitement Speaks Louder Than Evidence](https://adeyemiadeniji.substack.com/p/when-excitement-speaks-louder-than) | 2026-09-14 |
 <!-- LATEST_SUBSTACK:END -->
 
 ---

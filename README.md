@@ -8,8 +8,8 @@
 
 <p align="center">
   <i>
-    Computer Science builder working at the intersection of software, systems thinking,
-    human judgment, and responsible AI.
+    Computer Science undergraduate building software and digital products,
+    and writing about people, technology, work, and what I’m learning.
   </i>
 </p>
 
@@ -20,7 +20,7 @@
   <a href="https://adeyemiadeniji.substack.com" target="_blank">
     <img alt="Substack" src="https://img.shields.io/badge/Substack-FF6719?style=for-the-badge&logo=substack&logoColor=white">
   </a>
-  <a href="https://www.linkedin.com/in/adeyemi-adeniji-828204253/" target="_blank">
+  <a href="https://www.linkedin.com/in/adeyemi-adeniji/" target="_blank">
     <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-2B59C3?style=for-the-badge&logo=linkedin&logoColor=white">
   </a>
   <a href="mailto:danieladeniji001@gmail.com">
@@ -60,7 +60,7 @@ A reflective articulation workspace designed to help turn pressure, rough though
 
 **Status:** Building
 
-→ https://scope.samsoyombo.com/
+→ https://samsoyombo.com/scope/
 
 ### RILayer
 
@@ -71,6 +71,20 @@ The work explores how evidence, assumptions, readiness, governance risk, boundar
 **Status:** Prototype / validation
 
 → https://rilayer.com/
+
+### My Student OS
+
+An academic decision platform for tracking CGPA, mapping degree progress, and running "what-if" scenarios before they happen.
+
+**Status:** Usable · V2 in active development
+
+→ https://my-student-os.vercel.app
+
+### MaxME Careers Coach
+
+A career guidance and personal development platform offering free reflection, practical learning and coaching support.
+
+→ https://maxme.info/
 
 ### Personal platform
 
@@ -88,6 +102,8 @@ My personal website is both a portfolio and a living record of the systems, proj
 | -------------------------------- | -------------------------------------------------------------------------- | ------------------------ |
 | **SCOPE**                        | Reflective articulation workspace for clarity and decision quality         | Node.js · Full-stack     |
 | **RILayer**                      | Infrastructure for responsible human judgment around AI-assisted decisions | Systems · Responsible AI |
+| **My Student OS**                | Academic decision platform for CGPA tracking and degree planning           | Next.js · Supabase · Python |
+| **MaxME Careers Coach**          | Career guidance and personal development platform                          | Next.js · Web platform   |
 | **Personal Platform**            | Portfolio and publishing platform for my work and ideas                    | Astro · TypeScript       |
 | **Articles**                     | Lightweight technical and long-form writing platform                       | TypeScript               |
 | **Weather Forecast App**         | Frontend application built and deployed as a practical web project         | HTML · CSS               |
@@ -96,8 +112,10 @@ My personal website is both a portfolio and a living record of the systems, proj
 ### Live projects
 
 * **Portfolio:** https://www.adeyemiadeniji.dev/
-* **SCOPE:** https://scope.samsoyombo.com/
+* **SCOPE:** https://samsoyombo.com/scope/
 * **RILayer:** https://rilayer.com/
+* **My Student OS:** https://my-student-os.vercel.app
+* **MaxME:** https://maxme.info/
 * **Articles:** https://youngseeker.github.io/articles/
 
 ### Selected repositories
@@ -150,10 +168,10 @@ https://adeyemiadeniji.substack.com/
 <!-- LATEST_SUBSTACK:START -->
 | Latest writing | Date |
 |---|---:|
-| [What Focus Gave Me, and What It Cost](https://adeyemiadeniji.substack.com/p/what-focus-gave-me-and-what-it-cost) | 2026-12-26 |
 | [Adaptivity: Learning to Change When Your Old Ways Stop Working](https://adeyemiadeniji.substack.com/p/adaptivity-learning-to-change-when-your-old-ways-stop-working) | 2026-11-14 |
 | [Maybe Working Harder Isn't Always the Answer](https://adeyemiadeniji.substack.com/p/maybe-working-harder-isnt-always) | 2026-10-11 |
 | [The Discipline of Knowing What You Know](https://adeyemiadeniji.substack.com/p/the-discipline-of-knowing-what-you-know) | 2026-09-20 |
+| [When Excitement Speaks Louder Than Evidence](https://adeyemiadeniji.substack.com/p/when-excitement-speaks-louder-than) | 2026-09-14 |
 <!-- LATEST_SUBSTACK:END -->
 
 ---
